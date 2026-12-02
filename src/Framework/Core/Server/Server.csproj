@@ -20,13 +20,13 @@
     <None Update="Styles\**\*.scss" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AngleSharp" Version="1.5.2" />
+    <PackageReference Include="AngleSharp" Version="1.6.0" />
     <PackageReference Include="Azure.Messaging.EventGrid" Version="5.0.0" />
     <PackageReference Include="Azure.Storage.Blobs" Version="12.29.1" />
     <PackageReference Include="DartSass.Native.win-arm64" Version="1.101.0" />
     <PackageReference Include="DartSass.Native.win-x64" Version="1.101.0" />
     <PackageReference Include="DartSassHost" Version="2.0.7" />
-    <PackageReference Include="HtmlSanitizer" Version="9.1.893-beta" />
+    <PackageReference Include="HtmlSanitizer" Version="9.1.973" />
     <PackageReference Include="JavaScriptEngineSwitcher.ChakraCore" Version="3.31.0" />
     <PackageReference Include="JavaScriptEngineSwitcher.ChakraCore.Native.win-arm64" Version="3.31.0" />
     <PackageReference Include="JavaScriptEngineSwitcher.ChakraCore.Native.win-x64" Version="3.31.0" />
