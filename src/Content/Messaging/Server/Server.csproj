@@ -12,6 +12,7 @@
     <ProjectReference Include="..\Shared\Shared.csproj" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="10.0.14" />
     <None Update="Styles\**\*.scss" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
